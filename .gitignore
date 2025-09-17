@@ -1,0 +1,30 @@
+# Environment variables (contains API keys)
+.env
+
+# Telegram session files (contains personal auth)
+*.session*
+
+# Blacklist file (contains personal target list)
+scammer_blacklist.json
+
+# Bot logs (may contain personal info)
+scammer_bot.log
+
+# Virtual environment
+bot_env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
