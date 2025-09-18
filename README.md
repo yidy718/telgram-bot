@@ -4,12 +4,12 @@ An AI-powered Telegram userbot that automatically responds to scammers with conf
 
 ## Features
 
-- 🤖 **AI-powered responses** - Uses Claude API to generate believable but confusing responses
-- 📱 **Telegram userbot** - Monitors your personal messages automatically
-- 🎯 **Blacklist system** - Only responds to users you specifically target
-- ⏰ **Human-like timing** - Realistic delays and follow-up behavior
-- 😂 **Entertaining responses** - Wastes scammers' time with absurd questions
-- 🔒 **Privacy-focused** - Only you control who gets auto-responses
+-  **AI-powered responses** - Uses Claude API to generate believable but confusing responses
+-  **Telegram userbot** - Monitors your personal messages automatically
+-  **Blacklist system** - Only responds to users you specifically target
+-  **Human-like timing** - Realistic delays and follow-up behavior
+-  **Entertaining responses** - Wastes scammers' time with absurd questions
+-  **Privacy-focused** - Only you control who gets auto-responses
 
 ## Setup
 
